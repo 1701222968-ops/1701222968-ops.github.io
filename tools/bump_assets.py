@@ -5,7 +5,7 @@ import re
 
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 PAGES = ["index.html", "cases.html", "capabilities.html", "team.html", "contact.html"]
-V = "13"
+V = "14"
 
 for page in PAGES:
     path = os.path.join(ROOT, page)

@@ -5,9 +5,9 @@
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <meta name="theme-color" content="#f6f5f0">
 <title>项目案例 · 郑州大学机器人团队</title>
-<meta name="description" content="机械臂数采与 ACT / π₀.5 真机部署、双臂履带工厂搬运、动捕服驱动 G1、智元 X1 人形平台验证等真实项目。">
+<meta name="description" content="机械臂插拔、双臂履带工厂搬运、动捕带 G1、智元 X1 二次开发。">
 <link rel="icon" href="assets/img/favicon.png" type="image/png">
-<link rel="stylesheet" href="assets/css/style.css?v=13">
+<link rel="stylesheet" href="assets/css/style.css?v=14">
 </head>
 <body>
 
@@ -35,8 +35,8 @@
   <section class="page-head">
     <div class="wrap">
       <span class="eyebrow">Case Studies · 2025—2026</span>
-      <h1>把项目做成<br><span class="grad-text">可验收的结果</span></h1>
-      <p class="lead">从机械臂精细插入，到工厂里的长程搬运；从动捕服驱动，到人形平台验证。每个案例都写清了指标、做法与当前状态。</p>
+      <h1>每个项目，<br><span class="grad-text">都要能验收</span></h1>
+      <p class="lead">机械臂插 USB、工厂搬箱子、动捕服带 G1、X1 上做二次开发。下面每个项目都写了指标、怎么做的、现在做到哪。</p>
     </div>
   </section>
 
@@ -44,10 +44,10 @@
     <nav class="case-nav" aria-label="案例导航">
       <a href="#case-1">01 机械臂数采</a>
       <a href="#case-2">02 工厂搬运</a>
-      <a href="#case-3">03 动捕驱动</a>
+      <a href="#case-3">03 动捕/G1</a>
       <a href="#case-4">04 人形平台</a>
       <a href="#case-5">05 本科训练</a>
-      <a href="#case-6">06 工程实践</a>
+      <a href="#case-6">06 其他</a>
     </nav>
   </div>
 
@@ -60,7 +60,7 @@
           <span class="pill hot">机械臂 · 模仿学习</span>
         </div>
         <h2>USB 与电源插头插入：<br>从 200 条示范到真机策略</h2>
-        <p>需求方要求在 Piper 主从臂上完成两类精细插入任务。原平台按「固定位置」设计采集配额，无法满足随机起点要求——我们重建任务定义与配额逻辑，并打通采集、转换、训练、部署四个环节。</p>
+        <p>对方要在 Piper 主从臂上采 USB 和电源插头插入的数据。原来的采集平台只按固定位置分配额，起点不能随机。我们改了任务定义和配额，也把采集、转换、训练、部署四段接了起来。</p>
 
         <div class="facts">
           <div class="fact"><b>200</b><span>条成功示范<br>2 任务 × 100 起点</span></div>
@@ -69,10 +69,10 @@
         </div>
 
         <ul class="do-list">
-          <li><b>受控随机起点：</b>15×15cm 方格均分 4 格，每格 25 个均匀随机点，替代固定位置。</li>
-          <li><b>一键移植包：</b>自动探测仓库、逐文件备份、静态校验，并打印回滚命令。</li>
-          <li><b>双策略训练：</b>ACT 动作块 100、ResNet18、训练 2 万步、5200 万参数；π₀.5 在华为云训练。</li>
-          <li><b>真机部署：</b>数采机采集观测，GPU 工作站推理；队列半仓预取，消除指令抖动。</li>
+          <li><b>随机起点：</b>15×15cm 划成 4 格，每格 25 个随机点，一共 100 个起点。</li>
+          <li><b>移植包：</b>自动找仓库、逐个文件备份、做静态检查，最后打印回滚命令。</li>
+          <li><b>两套模型：</b>ACT 用动作块 100、ResNet18，训了 2 万步；π₀.5 在华为云上训。</li>
+          <li><b>真机：</b>数采机采观测，工作站推理，30Hz 下发。队列预取是为了少抖。</li>
         </ul>
 
         <div class="status-list">
@@ -101,8 +101,8 @@
           <span class="pill">案例 02</span>
           <span class="pill hot">双臂履带 · VLA 长程任务</span>
         </div>
-        <h2>工厂周转箱搬运：<br>需求即指标</h2>
-        <p>与工厂洽谈后，把业务需求直接转化为可验收的量化指标：10 分钟内完成周转箱搬运与空箱补充，导航误差 ±5cm。任务开始前，双方对「做完了」的理解就一致。</p>
+        <h2>工厂周转箱搬运：<br>10 分钟、±5cm</h2>
+        <p>跟工厂谈完，先把指标定下来：10 分钟内把周转箱搬完、空箱补上，导航误差 ±5cm。开始做之前，双方对「做完」的标准是一致的。</p>
 
         <div class="facts">
           <div class="fact"><b>10 分钟</b><span>完成搬运与空箱补充</span></div>
@@ -111,17 +111,17 @@
         </div>
 
         <ul class="do-list">
-          <li><b>场景还原：</b>按工厂现场搭建测试场景，让训练数据与真机测试贴近真实工况。</li>
-          <li><b>数据闭环：</b>自建数采团队全程伴随，按模型表现调整数据集构成与操作方式。</li>
-          <li><b>模型落地：</b>使用 NVIDIA A40 服务器训练 π₀.5，部署到双臂履带机器人执行搬运。</li>
-          <li><b>硬件适配：</b>升降台加装光电传感器做零位检测，保证搬运动作起点一致。</li>
+          <li><b>场景：</b>按工厂现场搭了一遍，训练和测试都在里面做。</li>
+          <li><b>数据：</b>采集团队跟着项目走，模型哪里不行就补哪里的数据，操作方式也跟着改。</li>
+          <li><b>模型：</b>在 A40 上训 π₀.5，训完部署到双臂履带机器人上搬。</li>
+          <li><b>硬件：</b>升降台加了光电传感器做零位检测，每次搬运的起点一致。</li>
         </ul>
 
         <div class="status-list">
           <span class="status"><span class="dot"></span>指标已确定</span>
           <span class="status"><span class="dot"></span>场景已搭建</span>
           <span class="status"><span class="dot"></span>模型已部署</span>
-          <span class="status wip"><span class="dot"></span>实测数据积累中</span>
+          <span class="status wip"><span class="dot"></span>还在攒实测数据</span>
         </div>
       </div>
 
@@ -144,8 +144,8 @@
           <span class="pill">案例 03</span>
           <span class="pill hot">动捕 · 人形机器人</span>
         </div>
-        <h2>动捕服驱动机器人：<br>从人体动作到 G1</h2>
-        <p>与汉威科技集团合作，对标 Xsens 研发动捕服（IMU + 柔性拉伸传感器）。目标是把「人做的动作」准确转化为「机器人能执行的动作」，打通校准、重定向、仿真与真机。</p>
+        <h2>动捕服带 G1：<br>从人体动作到真机</h2>
+        <p>和汉威一起做对标 Xsens 的动捕服，IMU 加柔性拉伸传感器。要解决的问题很具体：人做的动作，怎么让机器人做出来。中间要过校准、重定向、仿真、真机四道关。</p>
 
         <div class="facts">
           <div class="fact"><b>OpenSim</b><span>全身 IMU 磁校准</span></div>
@@ -154,16 +154,16 @@
         </div>
 
         <ul class="do-list">
-          <li><b>磁校准：</b>用 OpenSim 初始化全身 IMU 磁力计初值，换场地、换地区仍保持一致的参考基准。</li>
-          <li><b>重定向修复：</b>正向运动学计算根节点高度；三种根节点模式；MAD 关节去毛刺 + 关键点低通滤波。</li>
-          <li><b>先仿真后真机：</b>先打通动捕服控制仿真人形，再推进宇树 G1 真机接入。</li>
-          <li><b>采集装备：</b>自研全自主数采盒子、强脑灵巧手、汉威动捕手套。</li>
+          <li><b>磁校准：</b>用 OpenSim 给全身 IMU 的磁力计做初值。换场地、换地区，参考基准还能对上。</li>
+          <li><b>重定向：</b>用正向运动学算根节点高度；根节点有三种模式；关节角用 MAD 去毛刺，关键点加低通。</li>
+          <li><b>先在仿真里试：</b>把动捕服和人形接上，再去接 G1 真机。</li>
+          <li><b>采集设备：</b>自己做数采盒子，配强脑灵巧手和汉威的动捕手套。</li>
         </ul>
 
         <div class="status-list">
-          <span class="status"><span class="dot"></span>仿真已打通</span>
-          <span class="status"><span class="dot"></span>重定向 v2 已交付</span>
-          <span class="status"><span class="dot"></span>灵巧手与手套就位</span>
+          <span class="status"><span class="dot"></span>仿真已接上</span>
+          <span class="status"><span class="dot"></span>重定向 v2 已完成</span>
+          <span class="status"><span class="dot"></span>灵巧手和手套到了</span>
           <span class="status wip"><span class="dot"></span>G1 接入中</span>
         </div>
       </div>
@@ -188,8 +188,8 @@
           <span class="pill">案例 04</span>
           <span class="pill hot">人形平台 · 二次开发</span>
         </div>
-        <h2>智元灵犀 X1：<br>把平台当验证场</h2>
-        <p>31 关节人形平台。官方开源只覆盖双足行走，上肢操作与夹爪控制需要自己摸清边界。我们的工作指向可迁移的算法与方案，而不是演示。</p>
+        <h2>智元灵犀 X1：<br>缺的部分自己补</h2>
+        <p>31 关节的人形平台。官方只开源了双足行走，上肢和夹爪要自己摸。我们在上面试的东西，最后要能搬到别的本体上，不是做个演示就完了。</p>
 
         <div class="facts">
           <div class="fact"><b>31</b><span>关节 · 人形本体</span></div>
@@ -198,10 +198,10 @@
         </div>
 
         <ul class="do-list">
-          <li><b>全流程验证：</b>修改配置 → 仿真训练 → 导出 ONNX → 替换策略文件 → 真机运行。</li>
-          <li><b>行走诊断：</b>定位步态硬生成、奖励权重失衡、推力训练不足、模式切换相位归零 4 个根因。</li>
-          <li><b>架构选型：</b>对比切换式、分层式、统一式，选定「行走 → 站定 → 操作」作为起点。</li>
-          <li><b>二次开发：</b>通过配置新增 PD 控制动作并验证生效；夹爪接管方案已设计。</li>
+          <li><b>整条流程：</b>修改配置 → 仿真训练 → 导出 ONNX → 替换策略文件 → 真机运行。</li>
+          <li><b>行走：</b>找到 4 个原因——步态是正弦硬生成的、站立奖励权重太高、推力训练不够、切模式时相位归零。</li>
+          <li><b>架构：</b>比较了切换式、分层式、统一式，先选「走 → 站住 → 操作」的切换式。</li>
+          <li><b>二次开发：</b>改配置加了一个 PD 动作（挥手），在真机上验证过；夹爪接管的方案也定了。</li>
         </ul>
 
         <div class="chain" aria-label="X1 通信拓扑">
@@ -211,7 +211,7 @@
         <div class="status-list">
           <span class="status"><span class="dot"></span>官方模型已跑通</span>
           <span class="status"><span class="dot"></span>PD 动作已验证</span>
-          <span class="status wip"><span class="dot"></span>跨本体移植持续进行</span>
+          <span class="status wip"><span class="dot"></span>跨本体移植还在做</span>
         </div>
       </div>
 
@@ -233,9 +233,9 @@
       <div class="sec-head reveal">
         <div>
           <span class="sec-no">05 / MORE</span>
-          <h2>在研与工程实践</h2>
+          <h2>还在做的和做过的</h2>
         </div>
-        <p class="sec-lead">能力不是只在一条项目线上长出来的。</p>
+        <p class="sec-lead">这些东西不是只在一个项目里练出来的。</p>
       </div>
 
       <div class="grid grid-2">
@@ -246,7 +246,7 @@
           </div>
           <div class="case-body">
             <h3>具身智能开源复刻与本科生带队</h3>
-            <p>以差速小车 + RK3588 + Piper 机械臂为载体，带本科生复刻开源项目。已审读 26 个代码模块，设计 8 周培养节奏与「机器人 + 信息安全」交叉课题。</p>
+            <p>用差速小车、RK3588 和 Piper 机械臂，带本科生复刻开源项目。代码看了 26 个模块，培养计划排了 8 周，还加了「机器人 + 信息安全」的交叉题。</p>
             <div class="case-metrics"><span>26 个模块</span><span>8 周三档</span><span>3–4 人 / 组</span></div>
           </div>
         </article>
@@ -254,11 +254,11 @@
         <article class="case-card reveal" id="case-6">
           <div class="media">
             <img src="assets/img/ph/case6-lab.svg" data-real="assets/img/case6-lab.jpg" alt="采集台与实验室">
-            <div class="case-top"><span class="pill">06 · 工程实践</span><span class="pill hot">平台搭建</span></div>
+            <div class="case-top"><span class="pill">06 · 其他</span><span class="pill hot">平台搭建</span></div>
           </div>
           <div class="case-body">
-            <h3>采集台、移动平台与嵌入式积累</h3>
-            <p>自建采集台：铝型材框架、直线导轨、亚克力板与多件 3D 打印件。团队另有移动操作平台、STM32 嵌入式与 3D 可视化开发经验。</p>
+            <h3>采集台、移动平台和嵌入式</h3>
+            <p>采集台是自己搭的：铝型材、直线导轨、亚克力板，还有一堆 3D 打印件。团队也做过移动操作平台、STM32 和 3D 可视化。</p>
             <div class="case-metrics"><span>3D 打印件</span><span>STM32</span><span>ROS 2</span></div>
           </div>
         </article>
@@ -271,9 +271,9 @@
       <div class="cta-panel reveal">
         <div class="cta-in">
           <div>
-            <span class="sec-no">NEXT CASE</span>
-            <h2>下一个案例，<br>可以是你的场景。</h2>
-            <p>告诉我们任务、现场和验收标准，我们来判断用哪条技术路线、需要多少数据。</p>
+            <span class="sec-no">NEXT</span>
+            <h2>下一个项目，<br>可以是你的。</h2>
+            <p>把任务、现场和验收标准说一下，我们来判断用什么路线、要采多少数据。</p>
           </div>
           <div class="cta-actions">
             <a class="btn btn-primary" href="contact.html">聊聊项目
@@ -308,6 +308,6 @@
   </div>
 </footer>
 
-<script src="assets/js/main.js?v=13"></script>
+<script src="assets/js/main.js?v=14"></script>
 </body>
 </html>

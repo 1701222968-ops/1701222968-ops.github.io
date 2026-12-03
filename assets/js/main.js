@@ -1,4 +1,4 @@
-/* 站点交互：移动端导航 / 滚动出现 / 缺图占位 / 年份 */
+/* 站点交互：移动端导航 / 滚动出现 / 图片占位 / 年份 */
 (function () {
   "use strict";
 
@@ -42,7 +42,7 @@
   }
 
   /* ---------- 占位图优先，检测到真实图片后替换 ---------- */
-  var IMG_VERSION = "4";
+  var IMG_VERSION = "6";
   function loadReal(img) {
     if (img.dataset.realTried) return;
     img.dataset.realTried = "1";
@@ -73,6 +73,20 @@
   } else {
     realImgs.forEach(loadReal);
   }
+
+  /* ---------- 滚动进度 / 导航阴影 ---------- */
+  var nav = document.querySelector(".nav");
+  var progress = document.createElement("div");
+  progress.className = "scroll-progress";
+  document.body.appendChild(progress);
+  function onScroll() {
+    var max = document.documentElement.scrollHeight - window.innerHeight;
+    var ratio = max > 0 ? Math.min(1, Math.max(0, window.scrollY / max)) : 0;
+    progress.style.transform = "scaleX(" + ratio + ")";
+    if (nav) nav.classList.toggle("scrolled", window.scrollY > 8);
+  }
+  window.addEventListener("scroll", onScroll, { passive: true });
+  onScroll();
 
   /* ---------- 当前导航高亮 ---------- */
   var here = location.pathname.split("/").pop() || "index.html";

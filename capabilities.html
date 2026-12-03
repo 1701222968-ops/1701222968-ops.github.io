@@ -1,0 +1,255 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>技术能力 · 具身智能团队</title>
+<meta name="description" content="遥操作数据采集、ACT / π₀.5 策略、人形机器人与动捕、ROS 2、嵌入式、边缘侧大模型部署。">
+<link rel="icon" href="assets/img/favicon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="assets/css/style.css?v=4">
+</head>
+<body>
+
+<header class="nav">
+  <div class="wrap nav-in">
+    <a class="brand" href="index.html" aria-label="具身智能团队 首页">
+      <svg class="brand-mark" viewBox="0 0 40 40" fill="none" aria-hidden="true">
+        <defs><linearGradient id="bm-nav" x1="0" y1="0" x2="40" y2="40"><stop stop-color="#4C8DFF"/><stop offset="1" stop-color="#22D3EE"/></linearGradient></defs>
+        <rect x="1.5" y="1.5" width="37" height="37" rx="11" stroke="url(#bm-nav)" stroke-width="1.4" fill="rgba(76,141,255,.08)"/>
+        <ellipse cx="20" cy="20" rx="12.5" ry="6" stroke="url(#bm-nav)" stroke-width="1.4" transform="rotate(-30 20 20)"/>
+        <ellipse cx="20" cy="20" rx="12.5" ry="6" stroke="url(#bm-nav)" stroke-width="1.4" transform="rotate(30 20 20)"/>
+        <circle cx="20" cy="20" r="2.8" fill="#E9EDF5"/>
+      </svg>
+      <span><span class="brand-name">具身智能团队</span><span class="brand-sub">EMBODIED INTELLIGENCE · ZZU</span></span>
+    </a>
+    <nav class="nav-links" id="navLinks" aria-label="主导航">
+      <a href="index.html">首页</a>
+      <a href="capabilities.html">能力</a>
+      <a href="cases.html">案例</a>
+      <a href="team.html">团队</a>
+      <a href="contact.html">联系</a>
+    </nav>
+    <a class="nav-cta" href="contact.html">合作洽谈
+      <svg viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg>
+    </a>
+    <button class="nav-toggle" aria-label="打开菜单" aria-expanded="false"><span></span></button>
+  </div>
+</header>
+
+<main>
+  <section class="page-head">
+    <div class="wrap">
+      <span class="eyebrow">Capabilities · Full Stack</span>
+      <h1>从数据到真机，<br>每一层都<span class="grad-text">自己动手</span></h1>
+      <p class="lead">主攻边缘侧大模型部署；同时具备数据采集、策略学习、人形机器人、动捕、嵌入式与运维的完整工程能力。</p>
+    </div>
+  </section>
+
+  <!-- 技术矩阵 -->
+  <section class="section">
+    <div class="wrap">
+      <div class="sec-head reveal">
+        <div>
+          <span class="sec-no">01 / STACK</span>
+          <h2>技术栈</h2>
+        </div>
+        <p class="sec-lead">标亮项为团队核心能力，<b>均已落到真实项目</b>；灰色为配套技能。</p>
+      </div>
+
+      <div class="skill-groups">
+        <article class="skill-group reveal">
+          <h3><span class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M4 19V5m0 14h16M7 15l3-4 3 2 4-6" stroke-linecap="round" stroke-linejoin="round"/></svg></span>数据采集与数据工程</h3>
+          <p class="sub">主从遥操作 · 四层质量框架 · 标准数据集格式</p>
+          <div class="skills">
+            <span class="skill core">主从遥操作</span><span class="skill core">随机起点设计</span><span class="skill core">配额控制</span>
+            <span class="skill core">时间同步</span><span class="skill core">HDF5</span><span class="skill core">LeRobotDataset</span>
+            <span class="skill">数据集体检</span><span class="skill">Parquet / MP4 / JSON</span><span class="skill">rosbag</span>
+          </div>
+        </article>
+
+        <article class="skill-group reveal">
+          <h3><span class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><circle cx="12" cy="12" r="4.2"/><path d="M12 3v4m0 10v4M3 12h4m10 0h4" stroke-linecap="round"/><circle cx="12" cy="12" r="1.2" fill="currentColor" stroke="none"/></svg></span>策略学习与真机部署</h3>
+          <p class="sub">模仿学习与 VLA 两条路线，均已在真机验证</p>
+          <div class="skills">
+            <span class="skill core">ACT</span><span class="skill core">π₀.5 / openpi</span><span class="skill core">LeRobot</span>
+            <span class="skill core">30Hz 下发</span><span class="skill core">队列预取</span><span class="skill core">抖动抑制</span>
+            <span class="skill">GPU 推理服务</span><span class="skill">单一控制源</span><span class="skill">数据迭代</span>
+          </div>
+        </article>
+
+        <article class="skill-group reveal">
+          <h3><span class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><circle cx="12" cy="5" r="2.2"/><path d="M12 7.2v4.3m0 0-4 3.2M12 11.5l4 3.2M8 14.7v3.6m8-3.6v3.6" stroke-linecap="round"/><circle cx="12" cy="19.5" r="1.8"/></svg></span>人形机器人与动作捕捉</h3>
+          <p class="sub">实时链路、强化学习行走、动捕重定向</p>
+          <div class="skills">
+            <span class="skill core">EtherCAT 1kHz</span><span class="skill core">CANFD</span><span class="skill core">ONNX 部署</span>
+            <span class="skill core">OpenSim 磁校准</span><span class="skill core">动作重定向</span><span class="skill core">MAD 去毛刺</span>
+            <span class="skill">Isaac Gym</span><span class="skill">MuJoCo</span><span class="skill">灵巧手</span>
+          </div>
+        </article>
+
+        <article class="skill-group reveal">
+          <h3><span class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><rect x="3" y="4" width="18" height="14" rx="2.5"/><path d="M8 21h8M12 18v3" stroke-linecap="round"/><path d="M7 9h4M7 13h8" stroke-linecap="round"/></svg></span>机器人中间件与仿真</h3>
+          <p class="sub">ROS 2 工程化 · 仿真先行</p>
+          <div class="skills">
+            <span class="skill core">ROS 2 Humble</span><span class="skill core">话题重映射</span><span class="skill core">自定义节点</span>
+            <span class="skill">launch 配置</span><span class="skill">Isaac Gym</span><span class="skill">MuJoCo</span>
+            <span class="skill">仿真场景还原</span><span class="skill">Linux</span><span class="skill">Ubuntu 22.04</span>
+          </div>
+        </article>
+
+        <article class="skill-group reveal">
+          <h3><span class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><rect x="7" y="7" width="10" height="10" rx="2"/><path d="M10 3v4m4-4v4M10 17v4m4-4v4M3 10h4m-4 4h4m10-4h4m-4 4h4" stroke-linecap="round"/></svg></span>嵌入式与硬件</h3>
+          <p class="sub">从电机驱动到采集台结构</p>
+          <div class="skills">
+            <span class="skill core">STM32</span><span class="skill core">FreeRTOS</span><span class="skill core">CAN 总线</span>
+            <span class="skill">电机驱动</span><span class="skill">编码器</span><span class="skill">传感器集成</span>
+            <span class="skill">3D 打印结构件</span><span class="skill">RK3588</span><span class="skill">采集台搭建</span>
+          </div>
+        </article>
+
+        <article class="skill-group reveal">
+          <h3><span class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M12 3l8 4v5c0 4.4-3.2 7.6-8 9-4.8-1.4-8-4.6-8-9V7l8-4z"/><path d="M9 12l2 2 4-4" stroke-linecap="round" stroke-linejoin="round"/></svg></span>运维与安全</h3>
+          <p class="sub">真机操作红线 · 远程运维规范</p>
+          <div class="skills">
+            <span class="skill core">单一控制源</span><span class="skill core">现场急停</span><span class="skill core">远程运维规范</span>
+            <span class="skill">Linux 权限</span><span class="skill">SSH 公钥</span><span class="skill">rsync</span>
+            <span class="skill">tmux</span><span class="skill">可回滚移植</span><span class="skill">排障工具箱</span>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- 数据质量 -->
+  <section class="section section-line">
+    <div class="wrap">
+      <div class="sec-head reveal">
+        <div>
+          <span class="sec-no">02 / DATA QUALITY</span>
+          <h2>数据质量，四层把关</h2>
+        </div>
+        <p class="sec-lead">坏数据在进入训练前就被拦截。<b>以「试采 → 训练 → 真机回放」小闭环</b>检验数据是否真的可训练。</p>
+      </div>
+
+      <div class="quality">
+        <div class="q-item reveal"><span class="qn">L1</span><h3>完整性</h3><p>录制、同步、标注与元数据齐全，无截断与丢帧。</p></div>
+        <div class="q-item reveal"><span class="qn">L2</span><h3>语义一致性</h3><p>观测与动作对应正确，语言指令与任务匹配。</p></div>
+        <div class="q-item reveal"><span class="qn">L3</span><h3>分布多样性</h3><p>起点、姿态与场景覆盖充分，不让模型只记住一种情况。</p></div>
+        <div class="q-item reveal"><span class="qn">L4</span><h3>可训练性</h3><p>小闭环试训练 + 真机回放，用效果反推数据质量。</p></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 硬件 -->
+  <section class="section section-line">
+    <div class="wrap">
+      <div class="sec-head reveal">
+        <div>
+          <span class="sec-no">03 / HARDWARE</span>
+          <h2>平台与装备</h2>
+        </div>
+        <p class="sec-lead">机械臂、双臂履带、两个人形本体、动捕设备与自研采集装置。</p>
+      </div>
+
+      <div class="hw-grid">
+        <article class="hw reveal">
+          <div class="im"><img src="assets/img/ph/case1-task.svg" data-real="assets/img/case1-task.jpg" alt="Piper 主从臂采集平台" loading="lazy"></div>
+          <div class="tx"><h3>Piper 主从臂数采平台</h3><div class="spec">PIPER · 4× REALSENSE · 30FPS</div><p>示教主臂 + 从臂，4 路相机；可扩展视触觉与六维力传感器。</p></div>
+        </article>
+        <article class="hw reveal">
+          <div class="im"><img src="assets/img/ph/case2-robot.svg" data-real="assets/img/case2-robot.jpg" alt="双臂履带机器人" loading="lazy"></div>
+          <div class="tx"><h3>双臂履带机器人</h3><div class="spec">DUAL ARM · TRACKED · LIFT</div><p>双机械臂 + 履带底盘 + 升降台，面向工厂搬运与 VLA 长程任务。</p></div>
+        </article>
+        <article class="hw reveal">
+          <div class="im"><img class="pos-top" src="assets/img/ph/case4-x1.svg" data-real="assets/img/case4-x1.jpg" alt="智元灵犀 X1" loading="lazy"></div>
+          <div class="tx"><h3>智元灵犀 X1</h3><div class="spec">31 JOINTS · ETHERCAT 1KHZ</div><p>人形机器人先锋验证平台，新算法与新方案先在 X1 上验证。</p></div>
+        </article>
+        <article class="hw reveal">
+          <div class="im"><img class="pos-top" src="assets/img/ph/case3-g1.svg" data-real="assets/img/case3-g1.jpg" alt="宇树 G1 与灵巧手" loading="lazy"></div>
+          <div class="tx"><h3>宇树 G1 + 灵巧手</h3><div class="spec">G1 · BRAINCO HAND</div><p>动捕驱动真机接入，搭配强脑灵巧手采集手部精细动作。</p></div>
+        </article>
+        <article class="hw reveal">
+          <div class="im"><img src="assets/img/ph/case3-suit.svg" data-real="assets/img/case3-suit.jpg" alt="动捕服" loading="lazy"></div>
+          <div class="tx"><h3>动捕服与动捕手套</h3><div class="spec">IMU + FLEX SENSOR · XSENS CLASS</div><p>与汉威科技共同研发，OpenSim 校准，适配不同场地与地区。</p></div>
+        </article>
+        <article class="hw reveal">
+          <div class="im"><img src="assets/img/ph/case6-lab.svg" data-real="assets/img/case6-lab.jpg" alt="数采工控机与采集台" loading="lazy"></div>
+          <div class="tx"><h3>数采工控机 ×4</h3><div class="spec">UBUNTU 22.04 · ROS 2 HUMBLE</div><p>统一系统基线的分布式采集节点，外加自建采集台与 3D 打印件。</p></div>
+        </article>
+      </div>
+
+      <div class="reveal" style="margin-top:26px;display:flex;flex-wrap:wrap;gap:8px">
+        <span class="chip"><i></i>2× RTX 3090Ti 工作站</span>
+        <span class="chip"><i></i>NVIDIA A40 服务器</span>
+        <span class="chip"><i></i>华为云服务器</span>
+        <span class="chip"><i></i>LeRobot</span>
+        <span class="chip"><i></i>openpi</span>
+        <span class="chip"><i></i>Isaac Gym</span>
+        <span class="chip"><i></i>MuJoCo</span>
+        <span class="chip"><i></i>OpenSim</span>
+      </div>
+    </div>
+  </section>
+
+  <!-- 数字 -->
+  <section class="stats" aria-label="关键数字">
+    <div class="wrap stats-in">
+      <div class="stat"><b>4<em> 台</em></b><span>统一基线的数采工控机</span></div>
+      <div class="stat"><b>4<em> 路</em></b><span>480×640 @ 30Hz 相机</span></div>
+      <div class="stat"><b>2×</b><span>RTX 3090Ti 科研工作站</span></div>
+      <div class="stat"><b>1<em> kHz</em></b><span>X1 EtherCAT 控制周期</span></div>
+      <div class="stat"><b>2<em> 类</em></b><span>策略真机落地</span></div>
+    </div>
+  </section>
+
+  <section class="section tight">
+    <div class="wrap">
+      <div class="cta-panel reveal">
+        <div class="cta-in">
+          <div>
+            <span class="sec-no">DEEP DIVE</span>
+            <h2>想看看这些能力<br>落在什么项目里？</h2>
+            <p>每个技术点背后都有对应的真实任务、数据与真机结果。</p>
+          </div>
+          <div class="cta-actions">
+            <a class="btn btn-primary" href="cases.html">看项目案例
+              <svg viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg>
+            </a>
+            <a class="btn btn-ghost" href="contact.html">联系我们</a>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer class="footer">
+  <div class="wrap">
+    <div class="footer-in">
+      <a class="brand" href="index.html" aria-label="具身智能团队 首页">
+        <svg class="brand-mark" viewBox="0 0 40 40" fill="none" aria-hidden="true">
+          <defs><linearGradient id="bm-ft" x1="0" y1="0" x2="40" y2="40"><stop stop-color="#4C8DFF"/><stop offset="1" stop-color="#22D3EE"/></linearGradient></defs>
+          <rect x="1.5" y="1.5" width="37" height="37" rx="11" stroke="url(#bm-ft)" stroke-width="1.4" fill="rgba(76,141,255,.08)"/>
+          <ellipse cx="20" cy="20" rx="12.5" ry="6" stroke="url(#bm-ft)" stroke-width="1.4" transform="rotate(-30 20 20)"/>
+          <ellipse cx="20" cy="20" rx="12.5" ry="6" stroke="url(#bm-ft)" stroke-width="1.4" transform="rotate(30 20 20)"/>
+          <circle cx="20" cy="20" r="2.8" fill="#E9EDF5"/>
+        </svg>
+        <span><span class="brand-name">具身智能团队</span><span class="brand-sub">EMBODIED INTELLIGENCE · ZZU</span></span>
+      </a>
+      <nav class="footer-nav" aria-label="页脚导航">
+        <a href="capabilities.html">技术能力</a>
+        <a href="cases.html">项目案例</a>
+        <a href="team.html">团队组织</a>
+        <a href="contact.html">联系我们</a>
+      </nav>
+    </div>
+    <div class="footer-meta">
+      <span>© <span data-year>2026</span> 具身智能团队 · 郑州大学</span>
+      <span>内容来自团队实际项目记录</span>
+    </div>
+  </div>
+</footer>
+
+<script src="assets/js/main.js?v=4"></script>
+</body>
+</html>

@@ -1,0 +1,324 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>项目案例 · 具身智能团队</title>
+<meta name="description" content="机械臂数采与 ACT / π₀.5 真机部署、双臂履带工厂搬运、动捕服驱动 G1、智元 X1 人形平台验证等真实项目。">
+<link rel="icon" href="assets/img/favicon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="assets/css/style.css?v=4">
+</head>
+<body>
+
+<header class="nav">
+  <div class="wrap nav-in">
+    <a class="brand" href="index.html" aria-label="具身智能团队 首页">
+      <svg class="brand-mark" viewBox="0 0 40 40" fill="none" aria-hidden="true">
+        <defs><linearGradient id="bm-nav" x1="0" y1="0" x2="40" y2="40"><stop stop-color="#4C8DFF"/><stop offset="1" stop-color="#22D3EE"/></linearGradient></defs>
+        <rect x="1.5" y="1.5" width="37" height="37" rx="11" stroke="url(#bm-nav)" stroke-width="1.4" fill="rgba(76,141,255,.08)"/>
+        <ellipse cx="20" cy="20" rx="12.5" ry="6" stroke="url(#bm-nav)" stroke-width="1.4" transform="rotate(-30 20 20)"/>
+        <ellipse cx="20" cy="20" rx="12.5" ry="6" stroke="url(#bm-nav)" stroke-width="1.4" transform="rotate(30 20 20)"/>
+        <circle cx="20" cy="20" r="2.8" fill="#E9EDF5"/>
+      </svg>
+      <span><span class="brand-name">具身智能团队</span><span class="brand-sub">EMBODIED INTELLIGENCE · ZZU</span></span>
+    </a>
+    <nav class="nav-links" id="navLinks" aria-label="主导航">
+      <a href="index.html">首页</a>
+      <a href="capabilities.html">能力</a>
+      <a href="cases.html">案例</a>
+      <a href="team.html">团队</a>
+      <a href="contact.html">联系</a>
+    </nav>
+    <a class="nav-cta" href="contact.html">合作洽谈
+      <svg viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg>
+    </a>
+    <button class="nav-toggle" aria-label="打开菜单" aria-expanded="false"><span></span></button>
+  </div>
+</header>
+
+<main>
+  <section class="page-head">
+    <div class="wrap">
+      <span class="eyebrow">Case Studies · 2025—2026</span>
+      <h1>把项目做成<br><span class="grad-text">可验收的结果</span></h1>
+      <p class="lead">从机械臂精细插入，到工厂里的长程搬运；从动捕服驱动，到人形平台验证。每个案例都写清了指标、做法与当前状态。</p>
+    </div>
+  </section>
+
+  <div class="wrap">
+    <nav class="case-nav" aria-label="案例导航">
+      <a href="#case-1">01 机械臂数采</a>
+      <a href="#case-2">02 工厂搬运</a>
+      <a href="#case-3">03 动捕驱动</a>
+      <a href="#case-4">04 人形平台</a>
+      <a href="#case-5">05 本科训练</a>
+      <a href="#case-6">06 工程实践</a>
+    </nav>
+  </div>
+
+  <!-- 案例一 -->
+  <article class="case-block" id="case-1">
+    <div class="wrap case-grid">
+      <div class="case-copy reveal">
+        <div class="tags">
+          <span class="pill">案例 01</span>
+          <span class="pill hot">机械臂 · 模仿学习</span>
+        </div>
+        <h2>USB 与电源插头插入：<br>从 200 条示范到真机策略</h2>
+        <p>需求方要求在 Piper 主从臂上完成两类精细插入任务。原平台按「固定位置」设计采集配额，无法满足随机起点要求——我们重建任务定义与配额逻辑，并打通采集、转换、训练、部署四个环节。</p>
+
+        <div class="facts">
+          <div class="fact"><b>200</b><span>条成功示范<br>2 任务 × 100 起点</span></div>
+          <div class="fact"><b>30 Hz</b><span>真机稳定下发</span></div>
+          <div class="fact"><b>8–22 ms</b><span>单步推理</span></div>
+        </div>
+
+        <ul class="do-list">
+          <li><b>受控随机起点：</b>15×15cm 方格均分 4 格，每格 25 个均匀随机点，替代固定位置。</li>
+          <li><b>一键移植包：</b>自动探测仓库、逐文件备份、静态校验，并打印回滚命令。</li>
+          <li><b>双策略训练：</b>ACT 动作块 100、ResNet18、训练 2 万步、5200 万参数；π₀.5 在华为云训练。</li>
+          <li><b>真机部署：</b>数采机采集观测，GPU 工作站推理；队列半仓预取，消除指令抖动。</li>
+        </ul>
+
+        <div class="status-list">
+          <span class="status"><span class="dot"></span>USB 插入已复测通过</span>
+          <span class="status wip"><span class="dot"></span>插头任务复核中</span>
+          <span class="status wip"><span class="dot"></span>「开灯」任务方案已定</span>
+        </div>
+      </div>
+
+      <div class="case-media reveal">
+        <div class="main">
+          <img src="assets/img/ph/case1-rig.svg" data-real="assets/img/case1-rig.jpg" alt="Piper 主从臂采集台" loading="lazy">
+        </div>
+        <div class="duo single keep43">
+          <div class="shot-sm"><img src="assets/img/ph/case1-task.svg" data-real="assets/img/case1-task.jpg" alt="USB 与电源插头插入特写" loading="lazy"></div>
+        </div>
+      </div>
+    </div>
+  </article>
+
+  <!-- 案例二 -->
+  <article class="case-block" id="case-2">
+    <div class="wrap case-grid flip">
+      <div class="case-copy reveal">
+        <div class="tags">
+          <span class="pill">案例 02</span>
+          <span class="pill hot">双臂履带 · VLA 长程任务</span>
+        </div>
+        <h2>工厂周转箱搬运：<br>需求即指标</h2>
+        <p>与工厂洽谈后，把业务需求直接转化为可验收的量化指标：10 分钟内完成周转箱搬运与空箱补充，导航误差 ±5cm。任务开始前，双方对「做完了」的理解就一致。</p>
+
+        <div class="facts">
+          <div class="fact"><b>10 分钟</b><span>完成搬运与空箱补充</span></div>
+          <div class="fact"><b>±5 cm</b><span>导航误差指标</span></div>
+          <div class="fact"><b>A40</b><span>π₀.5 训练算力</span></div>
+        </div>
+
+        <ul class="do-list">
+          <li><b>场景还原：</b>按工厂现场搭建测试场景，让训练数据与真机测试贴近真实工况。</li>
+          <li><b>数据闭环：</b>自建数采团队全程伴随，按模型表现调整数据集构成与操作方式。</li>
+          <li><b>模型落地：</b>使用 NVIDIA A40 服务器训练 π₀.5，部署到双臂履带机器人执行搬运。</li>
+          <li><b>硬件适配：</b>升降台加装光电传感器做零位检测，保证搬运动作起点一致。</li>
+        </ul>
+
+        <div class="status-list">
+          <span class="status"><span class="dot"></span>指标已确定</span>
+          <span class="status"><span class="dot"></span>场景已搭建</span>
+          <span class="status"><span class="dot"></span>模型已部署</span>
+          <span class="status wip"><span class="dot"></span>实测数据积累中</span>
+        </div>
+      </div>
+
+      <div class="case-media reveal">
+        <div class="main">
+          <img src="assets/img/ph/case2-robot.svg" data-real="assets/img/case2-robot.jpg" alt="双臂履带机器人" loading="lazy">
+        </div>
+        <div class="duo single">
+          <div class="shot-sm"><img src="assets/img/ph/case2-scene.svg" data-real="assets/img/case2-scene.jpg" alt="还原工厂现场的测试场景" loading="lazy"></div>
+        </div>
+      </div>
+    </div>
+  </article>
+
+  <!-- 案例三 -->
+  <article class="case-block" id="case-3">
+    <div class="wrap case-grid">
+      <div class="case-copy reveal">
+        <div class="tags">
+          <span class="pill">案例 03</span>
+          <span class="pill hot">动捕 · 人形机器人</span>
+        </div>
+        <h2>动捕服驱动机器人：<br>从人体动作到 G1</h2>
+        <p>与汉威科技集团合作，对标 Xsens 研发动捕服（IMU + 柔性拉伸传感器）。目标是把「人做的动作」准确转化为「机器人能执行的动作」，打通校准、重定向、仿真与真机。</p>
+
+        <div class="facts">
+          <div class="fact"><b>OpenSim</b><span>全身 IMU 磁校准</span></div>
+          <div class="fact"><b>3 类</b><span>重定向问题修复</span></div>
+          <div class="fact"><b>G1</b><span>真机接入进行中</span></div>
+        </div>
+
+        <ul class="do-list">
+          <li><b>磁校准：</b>用 OpenSim 初始化全身 IMU 磁力计初值，换场地、换地区仍保持一致的参考基准。</li>
+          <li><b>重定向修复：</b>正向运动学计算根节点高度；三种根节点模式；MAD 关节去毛刺 + 关键点低通滤波。</li>
+          <li><b>先仿真后真机：</b>先打通动捕服控制仿真人形，再推进宇树 G1 真机接入。</li>
+          <li><b>采集装备：</b>自研全自主数采盒子、强脑灵巧手、汉威动捕手套。</li>
+        </ul>
+
+        <div class="status-list">
+          <span class="status"><span class="dot"></span>仿真已打通</span>
+          <span class="status"><span class="dot"></span>重定向 v2 已交付</span>
+          <span class="status"><span class="dot"></span>灵巧手与手套就位</span>
+          <span class="status wip"><span class="dot"></span>G1 接入中</span>
+        </div>
+      </div>
+
+      <div class="case-media reveal">
+        <div class="main">
+          <img src="assets/img/ph/case3-g1.svg" data-real="assets/img/case3-g1.jpg" alt="宇树 G1" loading="lazy">
+        </div>
+        <div class="duo">
+          <div class="shot-sm"><img src="assets/img/ph/case3-sim.svg" data-real="assets/img/case3-sim.jpg" alt="仿真环境中的动作重定向" loading="lazy"></div>
+          <div class="shot-sm"><img src="assets/img/ph/case3-suit.svg" data-real="assets/img/case3-suit.jpg" alt="动捕服" loading="lazy"></div>
+        </div>
+      </div>
+    </div>
+  </article>
+
+  <!-- 案例四 -->
+  <article class="case-block" id="case-4">
+    <div class="wrap case-grid flip">
+      <div class="case-copy reveal">
+        <div class="tags">
+          <span class="pill">案例 04</span>
+          <span class="pill hot">人形平台 · 二次开发</span>
+        </div>
+        <h2>智元灵犀 X1：<br>把平台当验证场</h2>
+        <p>31 关节人形平台。官方开源只覆盖双足行走，上肢操作与夹爪控制需要自己摸清边界。我们的工作指向可迁移的算法与方案，而不是演示。</p>
+
+        <div class="facts">
+          <div class="fact"><b>31</b><span>关节 · 人形本体</span></div>
+          <div class="fact"><b>1 kHz</b><span>EtherCAT 分布式时钟</span></div>
+          <div class="fact"><b>10 章</b><span>训练部署操作手册</span></div>
+        </div>
+
+        <ul class="do-list">
+          <li><b>全流程验证：</b>修改配置 → 仿真训练 → 导出 ONNX → 替换策略文件 → 真机运行。</li>
+          <li><b>行走诊断：</b>定位步态硬生成、奖励权重失衡、推力训练不足、模式切换相位归零 4 个根因。</li>
+          <li><b>架构选型：</b>对比切换式、分层式、统一式，选定「行走 → 站定 → 操作」作为起点。</li>
+          <li><b>二次开发：</b>通过配置新增 PD 控制动作并验证生效；夹爪接管方案已设计。</li>
+        </ul>
+
+        <div class="chain" aria-label="X1 通信拓扑">
+          <span>主控</span><i>→</i><span>EtherCAT <b>1kHz</b></span><i>→</i><span>2× 驱动单元</span><i>→</i><span>CANFD</span><i>→</i><span>31 执行器</span>
+        </div>
+
+        <div class="status-list">
+          <span class="status"><span class="dot"></span>官方模型已跑通</span>
+          <span class="status"><span class="dot"></span>PD 动作已验证</span>
+          <span class="status wip"><span class="dot"></span>跨本体移植持续进行</span>
+        </div>
+      </div>
+
+      <div class="case-media reveal">
+        <div class="main">
+          <img src="assets/img/ph/case4-mocap.svg" data-real="assets/img/case4-mocap.jpg" alt="智元灵犀 X1" loading="lazy">
+        </div>
+        <div class="duo">
+          <div class="shot-sm"><img src="assets/img/ph/case4-x1.svg" data-real="assets/img/case4-x1.jpg" alt="智元灵犀 X1 硬件特写" loading="lazy"></div>
+          <div class="shot-sm"><img src="assets/img/ph/case4-console.svg" data-real="assets/img/case4-console.jpg" alt="X1 开发控制台" loading="lazy"></div>
+        </div>
+      </div>
+    </div>
+  </article>
+
+  <!-- 案例五、六 -->
+  <section class="section" id="case-5">
+    <div class="wrap">
+      <div class="sec-head reveal">
+        <div>
+          <span class="sec-no">05 / MORE</span>
+          <h2>在研与工程实践</h2>
+        </div>
+        <p class="sec-lead">能力不是只在一条项目线上长出来的。</p>
+      </div>
+
+      <div class="grid grid-2">
+        <article class="case-card reveal">
+          <div class="media">
+            <img src="assets/img/ph/case5-car.svg" data-real="assets/img/case5-car.jpg" alt="多功能小车" loading="lazy">
+            <div class="case-top"><span class="pill">05 · 在研</span><span class="pill hot">本科科研训练</span></div>
+          </div>
+          <div class="case-body">
+            <h3>具身智能开源复刻与本科生带队</h3>
+            <p>以差速小车 + RK3588 + Piper 机械臂为载体，带本科生复刻开源项目。已审读 26 个代码模块，设计 8 周培养节奏与「机器人 + 信息安全」交叉课题。</p>
+            <div class="case-metrics"><span>26 个模块</span><span>8 周三档</span><span>3–4 人 / 组</span></div>
+          </div>
+        </article>
+
+        <article class="case-card reveal" id="case-6">
+          <div class="media">
+            <img src="assets/img/ph/case6-lab.svg" data-real="assets/img/case6-lab.jpg" alt="采集台与实验室" loading="lazy">
+            <div class="case-top"><span class="pill">06 · 工程实践</span><span class="pill hot">平台搭建</span></div>
+          </div>
+          <div class="case-body">
+            <h3>采集台、移动平台与嵌入式积累</h3>
+            <p>自建采集台：铝型材框架、直线导轨、亚克力板与多件 3D 打印件。团队另有移动操作平台、STM32 嵌入式与 3D 可视化开发经验。</p>
+            <div class="case-metrics"><span>3D 打印件</span><span>STM32</span><span>ROS 2</span></div>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section class="section tight">
+    <div class="wrap">
+      <div class="cta-panel reveal">
+        <div class="cta-in">
+          <div>
+            <span class="sec-no">NEXT CASE</span>
+            <h2>下一个案例，<br>可以是你的场景。</h2>
+            <p>告诉我们任务、现场和验收标准，我们来判断用哪条技术路线、需要多少数据。</p>
+          </div>
+          <div class="cta-actions">
+            <a class="btn btn-primary" href="contact.html">聊聊项目
+              <svg viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg>
+            </a>
+            <a class="btn btn-ghost" href="capabilities.html">看技术能力</a>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer class="footer">
+  <div class="wrap">
+    <div class="footer-in">
+      <a class="brand" href="index.html" aria-label="具身智能团队 首页">
+        <svg class="brand-mark" viewBox="0 0 40 40" fill="none" aria-hidden="true">
+          <defs><linearGradient id="bm-ft" x1="0" y1="0" x2="40" y2="40"><stop stop-color="#4C8DFF"/><stop offset="1" stop-color="#22D3EE"/></linearGradient></defs>
+          <rect x="1.5" y="1.5" width="37" height="37" rx="11" stroke="url(#bm-ft)" stroke-width="1.4" fill="rgba(76,141,255,.08)"/>
+          <ellipse cx="20" cy="20" rx="12.5" ry="6" stroke="url(#bm-ft)" stroke-width="1.4" transform="rotate(-30 20 20)"/>
+          <ellipse cx="20" cy="20" rx="12.5" ry="6" stroke="url(#bm-ft)" stroke-width="1.4" transform="rotate(30 20 20)"/>
+          <circle cx="20" cy="20" r="2.8" fill="#E9EDF5"/>
+        </svg>
+        <span><span class="brand-name">具身智能团队</span><span class="brand-sub">EMBODIED INTELLIGENCE · ZZU</span></span>
+      </a>
+      <nav class="footer-nav" aria-label="页脚导航">
+        <a href="capabilities.html">技术能力</a>
+        <a href="cases.html">项目案例</a>
+        <a href="team.html">团队组织</a>
+        <a href="contact.html">联系我们</a>
+      </nav>
+    </div>
+    <div class="footer-meta">
+      <span>© <span data-year>2026</span> 具身智能团队 · 郑州大学</span>
+      <span>内容来自团队实际项目记录</span>
+    </div>
+  </div>
+</footer>
+
+<script src="assets/js/main.js?v=4"></script>
+</body>
+</html>
